@@ -1,4 +1,4 @@
-# impromptu
+# MicrosoftLearn
 
 This project provides an [online editor](https://scalafiddle.io) for creating, sharing and embedding Scala fiddles (little Scala programs that can run in your
 browser).
