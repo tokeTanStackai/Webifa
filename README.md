@@ -1,4 +1,4 @@
-# ScalaFiddle editor
+# impromptu
 
 This project provides an [online editor](https://scalafiddle.io) for creating, sharing and embedding Scala fiddles (little Scala programs that can run in your
 browser).
@@ -9,7 +9,7 @@ For documentation on how to use the ScalaFiddle editor, see the [Welcome](docs/W
 
 ## Hosting your own ScalaFiddle editor
 
-ScalaFiddle has been designed to be easy to host on your own. It's published as Docker images (`scalafiddle/scalafiddle-editor`,
+ScalaFiddle has been designed to be easy to host on your own. It's published as Docker images (`scalafiddle/impromptu`,
 `scalafiddle/scalafiddle-router` and `scalafiddle/scalafiddle-core`) which provide an easy way to set up your own service.
 
 ## Contributing
